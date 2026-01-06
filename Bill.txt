@@ -1,0 +1,127 @@
+=========== MEDICINE BILL ===========
+Date : 2025-12-30
+====================================
+
+1. Paracetamol 500mg
+Price          : ₹25.0
+Quantity       : 100
+Total Amount   : ₹2500.0
+Expiry Date    : 2026-05-31
+------------------------------------
+2. Paracetamol 650mg
+Price          : ₹30.0
+Quantity       : 80
+Total Amount   : ₹2400.0
+Expiry Date    : 2026-08-15
+------------------------------------
+3. Amoxicillin 250mg
+Price          : ₹120.5
+Quantity       : 50
+Total Amount   : ₹6025.0
+Expiry Date    : 2025-12-15
+------------------------------------
+4. Amoxicillin 500mg
+Price          : ₹180.0
+Quantity       : 40
+Total Amount   : ₹7200.0
+Expiry Date    : 2026-02-10
+------------------------------------
+5. Azithromycin 500mg
+Price          : ₹210.0
+Quantity       : 35
+Total Amount   : ₹7350.0
+Expiry Date    : 2026-01-20
+------------------------------------
+6. Cetirizine 10mg
+Price          : ₹15.75
+Quantity       : 200
+Total Amount   : ₹3150.0
+Expiry Date    : 2026-03-20
+------------------------------------
+7. Levocetirizine 5mg
+Price          : ₹22.0
+Quantity       : 150
+Total Amount   : ₹3300.0
+Expiry Date    : 2026-06-10
+------------------------------------
+8. Ibuprofen 400mg
+Price          : ₹45.0
+Quantity       : 120
+Total Amount   : ₹5400.0
+Expiry Date    : 2026-07-05
+------------------------------------
+9. Diclofenac 50mg
+Price          : ₹35.0
+Quantity       : 90
+Total Amount   : ₹3150.0
+Expiry Date    : 2025-11-30
+------------------------------------
+10. Pantoprazole 40mg
+Price          : ₹95.0
+Quantity       : 60
+Total Amount   : ₹5700.0
+Expiry Date    : 2026-09-18
+------------------------------------
+11. Omeprazole 20mg
+Price          : ₹85.0
+Quantity       : 70
+Total Amount   : ₹5950.0
+Expiry Date    : 2026-10-12
+------------------------------------
+12. Metformin 500mg
+Price          : ₹60.0
+Quantity       : 110
+Total Amount   : ₹6600.0
+Expiry Date    : 2027-01-25
+------------------------------------
+13. Metformin 1000mg
+Price          : ₹95.0
+Quantity       : 85
+Total Amount   : ₹8075.0
+Expiry Date    : 2027-03-14
+------------------------------------
+14. Amlodipine 5mg
+Price          : ₹55.0
+Quantity       : 130
+Total Amount   : ₹7150.0
+Expiry Date    : 2026-12-05
+------------------------------------
+15. Amlodipine 10mg
+Price          : ₹90.0
+Quantity       : 75
+Total Amount   : ₹6750.0
+Expiry Date    : 2026-11-22
+------------------------------------
+16. Atorvastatin 10mg
+Price          : ₹140.0
+Quantity       : 65
+Total Amount   : ₹9100.0
+Expiry Date    : 2026-04-10
+------------------------------------
+17. Atorvastatin 20mg
+Price          : ₹210.0
+Quantity       : 55
+Total Amount   : ₹11550.0
+Expiry Date    : 2026-05-18
+------------------------------------
+18. Vitamin C Tablets
+Price          : ₹65.0
+Quantity       : 200
+Total Amount   : ₹13000.0
+Expiry Date    : 2027-06-30
+------------------------------------
+19. Vitamin D3 Capsules
+Price          : ₹180.0
+Quantity       : 95
+Total Amount   : ₹17100.0
+Expiry Date    : 2027-02-28
+------------------------------------
+20. ORS Powder
+Price          : ₹20.0
+Quantity       : 300
+Total Amount   : ₹6000.0
+Expiry Date    : 2025-09-15
+------------------------------------
+
+GRAND TOTAL PAYABLE : ₹137450.0
+====================================
